@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <link rel="stylesheet" href="RegisterForm.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Register</h2>
+
+        <form>
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" placeholder="Enter password" required>
+            </div>
+
+            <div class="input-group">
+                <label>Confirm Password</label>
+                <input type="password" placeholder="Confirm password" required>
+            </div>
+
+          <div class="Dob-Container">
+<label>
+    DOB 
+</label>
+<input type="date" value="DateOfBirth" placeholder="Enter Your Date Of Birth" required>
+
+
+          </div>
+            <div class="input-group">
+                <label>Gender</label> 
+                <div class="gender-options">
+
+                    <label class="radio-container">Male
+                        <input type="radio" name="gender" value="male" required>
+                        <span class="custom-radio"></span>
+                    </label>
+
+                    <label class="radio-container">Female
+                        <input type="radio" name="gender" value="female">
+                        <span class="custom-radio"></span>
+                    </label>
+
+                </div>
+            </div>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <p class="login-text">
+            Already have an account? <a href="#">Login</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
